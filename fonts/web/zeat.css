@@ -1,4 +1,4 @@
-/* ZEAT 1.0: @font-face for the web. Put the woff2 folder next to this file. */
+/* ZEAT 1.1: @font-face for the web. Put the woff2 folder next to this file. */
 @font-face {
   font-family: 'ZEAT';
   src: url('woff2/ZEAT-Light.woff2') format('woff2'),
