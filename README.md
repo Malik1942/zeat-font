@@ -4,7 +4,7 @@ A stencil typeface drawn in code from the ZEAT wordmark by [Malik Zhang](https:/
 Every letter is cut the way the wordmark is cut. Free for personal and commercial use under the
 SIL Open Font License 1.1.
 
-**[Download ZEAT](https://github.com/Malik1942/zeat-font/releases/latest/download/ZEAT.zip)** (zip, 2.7 MB)
+**[Download ZEAT](https://github.com/Malik1942/zeat-font/releases/latest/download/ZEAT.zip)** (zip, 2.8 MB)
 
 ![ZEAT: the wordmark, the capitals, lowercase, figures and marks, sizes and the rules every letter follows](specimens/zeat-specimen.png)
 
@@ -45,6 +45,10 @@ Regular, Italic, Bold and Bold Italic form the ZEAT family.
 
 ## Versions
 
+- 1.2 (2026-12-21): in Bold the hyphen, dashes, minus, period, brackets,
+  quotes and the other free strokes now grow with the weight, as they thin
+  in Light: the hyphen is as thick as the letters' bars in every weight.
+  Only Bold and Bold Italic change; Light, Book and Regular are as in 1.1.
 - 1.1 (2026-12-21): 359 glyphs per style, up from 81. The letters of
   Western, Central and Eastern European languages (Latin-1, Latin
   Extended-A, Romanian Ș ș Ț ț) with marks drawn for each weight; the rest

@@ -1,6 +1,6 @@
 {
   "zeat": {
-    "$description": "ZEAT 1.1, a stencil typeface drawn in code from the ZEAT wordmark. SIL Open Font License 1.1.",
+    "$description": "ZEAT 1.2, a stencil typeface drawn in code from the ZEAT wordmark. SIL Open Font License 1.1.",
     "font": {
       "family": {
         "$type": "fontFamily",
