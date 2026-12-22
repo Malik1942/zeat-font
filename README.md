@@ -29,10 +29,20 @@ How it was drawn: [the ZEAT case study](https://www.malikzhang.com/work/zeat).
 | Regular, Italic | 400 | 340 | 52 |
 | Bold, Bold Italic | 700 | 410 | 63 |
 
-Each style has 77 glyphs: A to Z, a to z, 0 to 9 and . , : ; ! ? ' " - / ( ) &,
-and is kerned. The italics are 14 degree obliques. In Figma and other
+Each style has 81 glyphs: A to Z, a to z, 0 to 9, . , : ; ! ? ' " - / ( ) &
+and the curly quotes ‘ ’ “ ” (made from the comma), and is kerned. The space
+also answers for the no-break space. The italics are 14 degree obliques. In Figma and other
 apps, Light and Book show as their own families (ZEAT Light, ZEAT Book);
 Regular, Italic, Bold and Bold Italic form the ZEAT family.
+
+## Versions
+
+- 1.0 (2026-12-21): curly quotes and the apostrophe, so smart quotes in
+  Keynote, Word and Google Docs stay in ZEAT; the no-break space; the same
+  line spacing on Mac, Windows and the web; underline and strikeout
+  positions; listed with Latin fonts on Windows. Letters, figures and
+  kerning are unchanged from 0.2.
+- 0.2 (2026-12-21): first public files.
 
 ## Using it on the web
 
