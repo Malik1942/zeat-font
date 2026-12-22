@@ -1,0 +1,108 @@
+{
+  "zeat": {
+    "$description": "ZEAT 0.2, a stencil typeface drawn in code from the ZEAT wordmark. SIL Open Font License 1.1.",
+    "font": {
+      "family": {
+        "$type": "fontFamily",
+        "$value": [
+          "ZEAT",
+          "sans-serif"
+        ]
+      },
+      "weight": {
+        "light": {
+          "$type": "fontWeight",
+          "$value": 300
+        },
+        "book": {
+          "$type": "fontWeight",
+          "$value": 350
+        },
+        "regular": {
+          "$type": "fontWeight",
+          "$value": 400
+        },
+        "bold": {
+          "$type": "fontWeight",
+          "$value": 700
+        }
+      },
+      "italic-angle": {
+        "$type": "number",
+        "$value": 14,
+        "$description": "Degrees. The italic is an oblique of each weight."
+      }
+    },
+    "metric": {
+      "$description": "In em, from the font: 1400 units per em, cap height 1000.",
+      "cap-height": {
+        "$type": "number",
+        "$value": 0.7143
+      },
+      "x-height": {
+        "$type": "number",
+        "$value": 0.5229
+      },
+      "ascender": {
+        "$type": "number",
+        "$value": 0.7714
+      },
+      "descender": {
+        "$type": "number",
+        "$value": -0.2286
+      },
+      "line-height-solid": {
+        "$type": "number",
+        "$value": 1.0,
+        "$description": "Ascender to descender: set solid, lines just clear."
+      },
+      "stem": {
+        "light": {
+          "$type": "number",
+          "$value": 0.1429
+        },
+        "book": {
+          "$type": "number",
+          "$value": 0.1929
+        },
+        "regular": {
+          "$type": "number",
+          "$value": 0.2429
+        },
+        "bold": {
+          "$type": "number",
+          "$value": 0.2929
+        }
+      },
+      "cut": {
+        "light": {
+          "$type": "number",
+          "$value": 0.0286,
+          "$description": "40 font units"
+        },
+        "book": {
+          "$type": "number",
+          "$value": 0.0329,
+          "$description": "46 font units"
+        },
+        "regular": {
+          "$type": "number",
+          "$value": 0.0371,
+          "$description": "52 font units"
+        },
+        "bold": {
+          "$type": "number",
+          "$value": 0.045,
+          "$description": "63 font units"
+        }
+      }
+    },
+    "color": {
+      "wordmark": {
+        "$type": "color",
+        "$value": "#45E3EE",
+        "$description": "Sampled from the wordmark file zeat-wordmark-1728x388.png."
+      }
+    }
+  }
+}

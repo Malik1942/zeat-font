@@ -1,0 +1,65 @@
+/* ZEAT 0.2: @font-face for the web. Put the woff2 folder next to this file. */
+@font-face {
+  font-family: 'ZEAT';
+  src: url('woff2/ZEAT-Light.woff2') format('woff2'),
+       url('../ttf/ZEAT-Light.ttf') format('truetype');
+  font-weight: 300;
+  font-style: normal;
+  font-display: swap;
+}
+@font-face {
+  font-family: 'ZEAT';
+  src: url('woff2/ZEAT-Book.woff2') format('woff2'),
+       url('../ttf/ZEAT-Book.ttf') format('truetype');
+  font-weight: 350;
+  font-style: normal;
+  font-display: swap;
+}
+@font-face {
+  font-family: 'ZEAT';
+  src: url('woff2/ZEAT-Regular.woff2') format('woff2'),
+       url('../ttf/ZEAT-Regular.ttf') format('truetype');
+  font-weight: 400;
+  font-style: normal;
+  font-display: swap;
+}
+@font-face {
+  font-family: 'ZEAT';
+  src: url('woff2/ZEAT-Bold.woff2') format('woff2'),
+       url('../ttf/ZEAT-Bold.ttf') format('truetype');
+  font-weight: 700;
+  font-style: normal;
+  font-display: swap;
+}
+@font-face {
+  font-family: 'ZEAT';
+  src: url('woff2/ZEAT-LightItalic.woff2') format('woff2'),
+       url('../ttf/ZEAT-LightItalic.ttf') format('truetype');
+  font-weight: 300;
+  font-style: italic;
+  font-display: swap;
+}
+@font-face {
+  font-family: 'ZEAT';
+  src: url('woff2/ZEAT-BookItalic.woff2') format('woff2'),
+       url('../ttf/ZEAT-BookItalic.ttf') format('truetype');
+  font-weight: 350;
+  font-style: italic;
+  font-display: swap;
+}
+@font-face {
+  font-family: 'ZEAT';
+  src: url('woff2/ZEAT-Italic.woff2') format('woff2'),
+       url('../ttf/ZEAT-Italic.ttf') format('truetype');
+  font-weight: 400;
+  font-style: italic;
+  font-display: swap;
+}
+@font-face {
+  font-family: 'ZEAT';
+  src: url('woff2/ZEAT-BoldItalic.woff2') format('woff2'),
+       url('../ttf/ZEAT-BoldItalic.ttf') format('truetype');
+  font-weight: 700;
+  font-style: italic;
+  font-display: swap;
+}
