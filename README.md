@@ -6,7 +6,7 @@ SIL Open Font License 1.1.
 
 **[Download ZEAT](https://github.com/Malik1942/zeat-font/releases/latest/download/ZEAT.zip)** (zip, 2.7 MB)
 
-![ZEAT: the wordmark, the full character set, sizes and the rules every letter follows](specimens/zeat-specimen.png)
+![ZEAT: the wordmark, the capitals, lowercase, figures and marks, sizes and the rules every letter follows](specimens/zeat-specimen.png)
 
 Every letter with a mark and every symbol: [letters](specimens/zeat-letters.png),
 [symbols](specimens/zeat-symbols.png).
